@@ -1,1 +1,2 @@
-Here are links to widgets that work well with AerialSpaces Beta:
+![](http://useaerial.space/beta/aerialpairview.png)
+
