@@ -6,6 +6,6 @@ Spaces are completely customizable and have the following attributes:
 
 This is how you create a new space. 
 
-![](http://useaerial.space/beta/newspace.png)
+![](http://useaerial.space/beta/newspace.png) Click the + symbol to create your new space.
 
 ![](http://useaerial.space/beta/newspace2.png)
