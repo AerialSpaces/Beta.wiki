@@ -9,3 +9,7 @@ This is how you create a new space.
 ![](http://useaerial.space/beta/newspace.png) Click the + symbol to name your new space. If a space already exists with that name, you will be prompted to change your entry.
 
 ![](http://useaerial.space/beta/newspace2.png)
+
+Add any HTML in the Widget box and see the results update in real time. 
+
+Upload a custom background of your choice by selecting the upload button and selecting a file from your hard drive.
