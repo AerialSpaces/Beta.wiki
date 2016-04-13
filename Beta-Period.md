@@ -1,1 +1,2 @@
-For 90 days, AerialSpaces is offering 100 educators beta access to use the software for a discounted price. Be the first community of users to claim your space and test out features as we update and improve them. 
+For 90 days, AerialSpaces™ is offering 100 educators beta access to use the software for a discounted price. Be part of the first community of users to claim your space before anyone else! As a beta user you get immediate access to new features as soon as we update and improve them. Plus, your input helps to make the app better! 
+ 
