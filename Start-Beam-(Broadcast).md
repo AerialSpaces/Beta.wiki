@@ -1,9 +1,9 @@
+To start beaming from your space, click on the Start Beam button.
 ![](http://useaerial.space/beta/startbeam.png)
-Allow AerialSpaces to Access WebCam and Camera
+
+AerialSpaces will ask for access to your WebCam and Mic. Select allow and you can easily start streaming video/audio content.
 
 ![](http://www.tokbox.com/blog/wp-content/uploads/2014/10/AllowDeny.png)
-
-Start Beam Button 
 
 Archiving is initiated at Beam Start and continues during the duration of every Beam Session. 
 
