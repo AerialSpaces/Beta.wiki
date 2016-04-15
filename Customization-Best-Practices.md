@@ -9,7 +9,7 @@ The panel works best with companion sites that generate embed codes using iframe
 
 
 External sites that work best with the Learner Engagement Panel:
-**Twitter
-**Soundcloud
-**Google Docs
-**Flyzoo
+* Twitter
+* Soundcloud
+* Google Docs
+* Flyzoo
