@@ -7,3 +7,9 @@ You can add a combination of both HTML and JS in the panel to add multiple addit
 The panel works best with companion sites that generate embed codes using iframes.
 ![](http://useaerial.space/beta/twitterwidget.png)
 
+
+External sites that work best with the Learner Engagement Panel:
+Twitter
+Soundcloud
+Google Docs
+Flyzoo
