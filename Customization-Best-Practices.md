@@ -5,5 +5,5 @@ You can add a combination of both HTML and JS in the panel to add multiple addit
 ![](http://useaerial.space/beta/chatslides.png)
 
 The panel works best with companion sites that generate embed codes using iframes.
-![](http://useaerial.space/beta/twitterwidget.png width="50" height="100")
+![](http://useaerial.space/beta/twitterwidget.png width=50 height=100)
 
