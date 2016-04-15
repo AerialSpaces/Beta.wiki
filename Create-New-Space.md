@@ -12,4 +12,4 @@ This is how you create a new space.
 
 2.) Add any HTML in the Widget box and see the results update in real time. 
 
-3.) You can further customize your space by uploading a custom background of your choice. Click on the upload button and select a file from your hard drive. 
+3.) You can further customize your space by uploading a custom background of your choice. Click on the upload button and select a file from your hard drive. Files supported: jpg, png, gif
