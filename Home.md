@@ -6,4 +6,4 @@ There are two ways to participate in this Beta release,  as a single EDU SpaceOw
 
 The Beta version is only optimized to work in Google Chrome on desktop.  Other browsers and mobile devices will be supported in later releases.
 
-![](http://useaerial.space/beta/aerialpairview.png)
+![](http://aerialspac.es/images/AerialPairView.png)
