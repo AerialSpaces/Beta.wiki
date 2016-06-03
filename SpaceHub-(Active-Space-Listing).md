@@ -4,4 +4,3 @@ The public SpaceHub (`public.aerialspac.es`) lists all spaces of individual and 
 
 Active spaces (all spaces that are currently beaming (broadcasting)) will have a green icon next to the space name. 
 
-![](http://useaerial.space/beta/spacehub2.png)
