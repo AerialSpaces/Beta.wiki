@@ -7,6 +7,7 @@ Spaces are completely customizable and have the following attributes:
 To create a new space:
 
 1.) Click the + symbol to name your new space. If a space already exists with that name, you will be prompted to change your entry.
+
 ![New Space](http://blog.aerialspac.es/wp-content/uploads/2016/06/newspace.png)
 
 
