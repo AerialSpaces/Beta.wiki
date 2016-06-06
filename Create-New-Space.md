@@ -13,6 +13,8 @@ To create a new space:
 
 2.) Add any HTML in the Widget box and see the results update in real time. 
 
-![HTML](http://blog.aerialspac.es/wp-content/uploads/2016/06/AerialCLEP.png)
+![](http://blog.aerialspac.es/wp-content/uploads/2016/06/newspace2.png)
 
 3.) You can further customize your space by uploading a custom background of your choice. Click on the upload button and select a file from your hard drive. Files supported: jpg, png, gif
+
+![HTML](http://blog.aerialspac.es/wp-content/uploads/2016/06/AerialCLEP.png)
