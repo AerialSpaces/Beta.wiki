@@ -8,3 +8,4 @@ AerialSpaces will ask for access to your WebCam and Mic. Select allow and you ca
 
 Archiving is automatically initiated at Beam Start and continues during the duration of every Beam Session. 
 
+![](http://blog.aerialspac.es/wp-content/uploads/2016/06/archivingexample.png)
